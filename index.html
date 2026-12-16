@@ -3,58 +3,48 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#72b843">
-<meta name="description" content="SpelD is de spellenclub van Doetinchem. Ontmoet andere spelliefhebbers uit de Achterhoek en kom gratis kennismaken.">
+<meta name="description" content="SpelD is de spellenclub van Doetinchem. Ontmoet andere spelliefhebbers uit de Achterhoek, speel mee en kom gratis kennismaken.">
 <title>SpelD | Spellenclub Doetinchem</title>
 <style>
-:root{--green:#72b843;--dark:#245c35;--ink:#202820;--muted:#667067;--pale:#f4f8f0;--line:#e4e9e1}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.6 Arial,Helvetica,sans-serif;color:var(--ink)}a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
-header{background:#fff;border-bottom:1px solid var(--line)}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand img{display:block;width:190px;height:auto;max-height:70px;object-fit:contain;object-position:left center}.brand-fallback{font-size:30px;font-weight:800;letter-spacing:-1.5px;color:var(--dark)}.links{display:flex;align-items:center;gap:28px;font-size:15px;font-weight:700}.links a:hover{color:var(--dark)}.navcta,.button{display:inline-block;background:var(--green);color:#142515;padding:12px 20px;border-radius:6px;font-weight:700}.navcta:hover,.button:hover{background:#8acb5e}.menu{display:none}
-.hero{background:var(--pale);padding:62px 0 56px;text-align:center}.eyebrow{font-size:13px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--dark)}h1{font-size:clamp(38px,6vw,66px);line-height:1.05;letter-spacing:-2px;margin:14px 0 18px}.hero p{max-width:660px;margin:0 auto;color:#58635a;font-size:19px}.hero .button{margin-top:25px}
-.next{padding:42px 0 26px}.datebox{background:#fff;border:2px solid var(--green);border-radius:12px;padding:32px 24px;text-align:center;box-shadow:0 8px 26px #1e46200d}.date-label{font-weight:800;text-transform:uppercase;letter-spacing:2px;color:var(--dark);font-size:15px}.date{font-size:clamp(34px,6vw,58px);font-weight:900;line-height:1.12;letter-spacing:-1.5px;margin:12px 0;color:var(--dark)}.dateinfo{color:var(--muted);margin:0}.datebox .button{margin-top:20px}
-section.content{padding:48px 0}.content h2{font-size:32px;line-height:1.2;letter-spacing:-.7px;margin:0 0 12px}.content p{color:var(--muted);max-width:760px;margin:0}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:26px}.item{padding:20px 0;border-top:3px solid var(--green)}.item h3{margin:0 0 6px;font-size:19px}.item p{font-size:15px}
-.try{background:var(--pale);padding:42px 0}.tryinner{display:flex;align-items:center;justify-content:space-between;gap:25px}.try h2{font-size:30px;line-height:1.15;margin:0 0 8px}.try p{margin:0;color:var(--muted);max-width:650px}
-.info{display:grid;grid-template-columns:1fr 1fr;gap:32px}.info h2{font-size:26px;margin:0 0 10px}.info p{margin:0;color:var(--muted)}
-footer{background:#1d3826;color:#e9f0e7;padding:24px 0;font-size:14px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot a{text-decoration:underline}
-@media(max-width:720px){.nav{height:72px}.brand img{width:150px;max-height:60px}.links{gap:14px;font-size:13px}.navcta{display:none}.hero{padding:48px 0}.hero p{font-size:17px}.three{grid-template-columns:1fr;gap:12px}.item{padding:14px 0}.tryinner{display:block}.try .button{margin-top:18px}.info{grid-template-columns:1fr;gap:24px}}
-@media(max-width:480px){.wrap{width:calc(100% - 28px)}.links a:nth-child(1),.links a:nth-child(2){display:none}.datebox{padding:27px 14px}.content h2{font-size:28px}}
+:root{--green:#72b843;--dark:#245c35;--ink:#202820;--muted:#667067;--pale:#f5f8f2;--line:#e4e9e1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.65 Arial,Helvetica,sans-serif;color:var(--ink)}a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}.nav{min-height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand img{display:block;width:205px;max-height:76px;object-fit:contain;object-position:left center}.links{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:700}.links a:hover{color:var(--dark)}.navcta,.button{display:inline-block;background:var(--green);color:#142515;padding:12px 20px;border-radius:6px;font-weight:700}.navcta:hover,.button:hover{background:#8acb5e}
+.hero{padding:48px 0 42px;background:var(--pale)}.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.eyebrow{font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--dark)}h1{font-size:clamp(38px,5vw,58px);line-height:1.06;letter-spacing:-2px;margin:12px 0}.hero p{color:#58635a;font-size:18px;margin:0 0 22px;max-width:560px}.hero-photo{width:100%;height:330px;object-fit:cover;border-radius:8px;display:block}
+.next{padding:36px 0 18px}.datebox{background:#fff;border:2px solid var(--green);border-radius:10px;padding:32px 24px;text-align:center}.date-label{font-weight:800;text-transform:uppercase;letter-spacing:2px;color:var(--dark);font-size:15px}.date{font-size:clamp(34px,6vw,58px);font-weight:900;line-height:1.12;letter-spacing:-1.5px;margin:10px 0;color:var(--dark)}.dateinfo{color:var(--muted);margin:0}.datebox .button{margin-top:18px}
+section.content{padding:52px 0}.content h2{font-size:32px;line-height:1.2;letter-spacing:-.7px;margin:0 0 12px}.content p{color:var(--muted);max-width:760px;margin:0}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:24px}.item{padding:18px 0;border-top:3px solid var(--green)}.item h3{margin:0 0 5px;font-size:19px}.item p{font-size:15px}
+.photos{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:14px;margin-top:26px}.photos img{width:100%;height:210px;object-fit:cover;border-radius:7px;display:block}
+.try{background:var(--pale);padding:38px 0}.tryinner{display:flex;align-items:center;justify-content:space-between;gap:25px}.try h2{font-size:30px;line-height:1.15;margin:0 0 8px}.try p{margin:0;color:var(--muted);max-width:650px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:32px}.info h2{font-size:25px;margin:0 0 8px}.info p{margin:0;color:var(--muted)}
+.social{background:#f8faf6;padding:42px 0;text-align:center;border-top:1px solid var(--line)}.social h2{font-size:28px;margin:0 0 8px}.social p{color:var(--muted);margin:0 auto 18px;max-width:620px}.sociallinks{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.sociallinks a{border:1px solid #cbd8c8;border-radius:6px;padding:10px 18px;font-weight:700;background:white}.sociallinks a:hover{border-color:var(--green);background:#f2f8ed}
+footer{background:#1d3826;color:#e9f0e7;padding:23px 0;font-size:14px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot a{text-decoration:underline}
+@media(max-width:760px){.nav{min-height:72px}.brand img{width:160px;max-height:62px}.links{gap:13px;font-size:13px}.navcta{display:none}.hero-grid{grid-template-columns:1fr;gap:24px}.hero-photo{height:260px}.three{grid-template-columns:1fr;gap:10px}.item{padding:13px 0}.tryinner{display:block}.try .button{margin-top:18px}.info{grid-template-columns:1fr;gap:22px}.photos{grid-template-columns:1fr 1fr}.photos img:first-child{grid-column:span 2;height:230px}}
+@media(max-width:480px){.wrap{width:calc(100% - 28px)}.links a:nth-child(1),.links a:nth-child(2){display:none}.datebox{padding:26px 13px}.content h2{font-size:28px}.photos{gap:9px}.photos img{height:145px}.photos img:first-child{height:190px}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
-<a class="brand" href="#" aria-label="SpelD home"><img src="assets/speld-logo.webp" alt="SpelD - Spellenclub Doetinchem" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-fallback" style="display:none">SpelD</span></a>
-<nav class="links"><a href="#over">Over SpelD</a><a href="#praktisch">Praktische info</a><a href="#kennismaken">Gratis kennismaken</a></nav>
-<a class="navcta" href="mailto:info@spellenclubdoetinchem.nl?subject=Gratis%20kennismaken">Kom kennismaken</a>
+<a class="brand" href="#" aria-label="SpelD home"><img src="SpelDlogo-03.png" alt="SpelD - Spellenclub Doetinchem"></a>
+<nav class="links"><a href="#over">Over SpelD</a><a href="#sfeer">Sfeerimpressie</a><a href="#praktisch">Praktische info</a></nav>
+<a class="navcta" href="#kennismaken">Gratis kennismaken</a>
 </div></header>
 <main>
-<section class="hero"><div class="wrap">
-<div class="eyebrow">Spellenclub Doetinchem</div>
-<h1>Schuif gezellig aan<br>en speel mee!</h1>
-<p>Ontmoet andere spelliefhebbers uit Doetinchem en de Achterhoek. Ontdek leuke bordspellen, leer nieuwe mensen kennen en geniet van een gezellige zondagmiddag.</p>
-<a class="button" href="#kennismaken">Kom gratis kennismaken</a>
+<section class="hero"><div class="wrap hero-grid">
+<div><div class="eyebrow">Spellenclub Doetinchem</div><h1>Schuif gezellig aan<br>en speel mee!</h1><p>Ontmoet andere spelliefhebbers uit Doetinchem en de Achterhoek. Ontdek leuke bordspellen, leer nieuwe mensen kennen en geniet van een gezellige zondagmiddag.</p><a class="button" href="#kennismaken">Kom gratis kennismaken</a></div>
+<img class="hero-photo" src="clubfoto%20speld.jpg" alt="Leden van SpelD tijdens een gezellige spellenmiddag">
 </div></section>
 <section class="next wrap" id="speeldata"><div class="datebox">
-<div class="date-label">Volgende speeldata</div>
-<div class="date">ZONDAG [DATUM INVULLEN]</div>
-<p class="dateinfo">We spelen om de week op zondagmiddag.</p>
+<div class="date-label">Volgende speeldata</div><div class="date">ZONDAG [DATUM INVULLEN]</div><p class="dateinfo">We spelen om de week op zondagmiddag.</p>
 <a class="button" href="https://www.spellenclubdoetinchem.nl/speeldata/" target="_blank" rel="noopener">Bekijk alle speeldata</a>
 </div></section>
 <section class="content" id="over"><div class="wrap">
-<h2>Samen spelen, samenkomen.</h2>
-<p>SpelD brengt mensen met een liefde voor bordspellen samen. Of je nu al jaren speelt of gewoon eens wilt kijken of het iets voor je is: je bent van harte welkom. Je hoeft geen eigen groepje of spelervaring mee te nemen.</p>
-<div class="three">
-<div class="item"><h3>Ontmoet mensen</h3><p>Leer andere spelliefhebbers uit de buurt kennen.</p></div>
-<div class="item"><h3>Ontdek spellen</h3><p>Schuif aan bij bekende favorieten of probeer eens iets nieuws.</p></div>
-<div class="item"><h3>Geniet van gezelligheid</h3><p>Een ontspannen middag waarbij samen plezier maken vooropstaat.</p></div>
-</div>
+<h2>Samen spelen, samenkomen.</h2><p>SpelD brengt mensen met een liefde voor bordspellen samen. Of je nu al jaren speelt of gewoon eens wilt kijken of het iets voor je is: je bent van harte welkom. Je hoeft geen eigen groepje of spelervaring mee te nemen.</p>
+<div class="three"><div class="item"><h3>Ontmoet mensen</h3><p>Leer andere spelliefhebbers uit de buurt kennen.</p></div><div class="item"><h3>Ontdek spellen</h3><p>Schuif aan bij bekende favorieten of probeer eens iets nieuws.</p></div><div class="item"><h3>Geniet van gezelligheid</h3><p>Een ontspannen middag waarbij samen plezier maken vooropstaat.</p></div></div>
 </div></section>
-<section class="try" id="kennismaken"><div class="wrap tryinner">
-<div><h2>Eerst eens proberen? Dat kan gratis!</h2><p>Kom vrijblijvend kennismaken tijdens een spelmiddag. Je hoeft niets mee te nemen en alleen komen is helemaal prima. Stuur ons vooraf een berichtje, dan weten we dat je komt.</p></div>
-<a class="button" href="mailto:info@spellenclubdoetinchem.nl?subject=Ik%20kom%20graag%20gratis%20kennismaken">Ik wil kennismaken</a>
-</div></section>
-<section class="content" id="praktisch"><div class="wrap info">
-<div><h2>Wanneer spelen we?</h2><p>Om de week op zondagmiddag, doorgaans van 13:00 tot ongeveer 17:00 uur. Bekijk de speeldata voor de eerstvolgende bijeenkomst.</p></div>
-<div><h2>Waar vind je ons?</h2><p>Fort Garry Horse<br>Torontostraat 67<br>7007 BK Doetinchem</p></div>
-</div></section>
+<section class="content" id="sfeer" style="padding-top:0"><div class="wrap"><h2>Een kijkje bij SpelD</h2><p>Van bekende favorieten tot spellen die je nog nooit hebt geprobeerd: er is altijd iets leuks te ontdekken.</p>
+<div class="photos"><img src="tafel%20met%20spellen%20op%20speld.jpg" alt="Een tafel vol bordspellen bij SpelD"><img src="blood%20on%20the%20clocktower%20wordt%20gespeeld.jpg" alt="Blood on the Clocktower tijdens een spelmiddag"><img src="gespeelde%20spellen%20op%20speld.jpg" alt="Spellen die bij SpelD gespeeld zijn"></div></div></section>
+<section class="try" id="kennismaken"><div class="wrap tryinner"><div><h2>Eerst eens proberen? Dat kan gratis!</h2><p>Kom vrijblijvend kennismaken tijdens een spelmiddag. Je hoeft niets mee te nemen en alleen komen is helemaal prima. Stuur ons vooraf een berichtje, dan weten we dat je komt.</p></div><a class="button" href="mailto:info@spellenclubdoetinchem.nl?subject=Ik%20kom%20graag%20gratis%20kennismaken">Ik wil kennismaken</a></div></section>
+<section class="content" id="praktisch"><div class="wrap info"><div><h2>Wanneer spelen we?</h2><p>Om de week op zondagmiddag, doorgaans van 13:00 tot ongeveer 17:00 uur. Bekijk de speeldata voor de eerstvolgende bijeenkomst.</p></div><div><h2>Waar vind je ons?</h2><p>Fort Garry Horse<br>Torontostraat 67<br>7007 BK Doetinchem</p></div></div></section>
+<section class="social"><div class="wrap"><h2>Volg SpelD ook online</h2><p>Blijf op de hoogte van onze spelmiddagen, foto's en nieuwtjes. Op Instagram en Facebook zie je wat er bij SpelD op tafel komt.</p><div class="sociallinks"><a href="https://www.instagram.com/spellenclub_doetinchem/" target="_blank" rel="noopener">Instagram volgen ↗</a><a href="https://www.facebook.com/speld.doetinchem" target="_blank" rel="noopener">Volg ons op Facebook ↗</a></div></div></section>
 </main>
 <footer><div class="wrap foot"><span><strong>SpelD · Spellenclub Doetinchem</strong></span><span><a href="mailto:info@spellenclubdoetinchem.nl">Contact opnemen</a> · <a href="https://www.spellenclubdoetinchem.nl/">Huidige website</a></span></div></footer>
 </body></html>
