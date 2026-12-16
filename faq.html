@@ -36,6 +36,11 @@ footer{background:#1d3826;color:#e9f0e7;padding:22px 0;font-size:14px}.foot{disp
   .button,.navcta,.cta,.sociallinks a,.social a{transition:none}
   .button:hover,.navcta:hover,.cta:hover,.sociallinks a:hover,.social a:hover{transform:none}
 }
+
+/* Desktop: toon de navigatielinks ook als het details-menu niet opengeklapt is */
+@media(min-width:761px){
+  .mobile-menu:not([open]) .links{display:flex!important}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
