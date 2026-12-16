@@ -33,6 +33,11 @@ footer{background:#1d3826;color:#e9f0e7;padding:22px 0;font-size:14px}.foot{disp
   .button,.navcta,.cta,.sociallinks a,.social a{transition:none}
   .button:hover,.navcta:hover,.cta:hover,.sociallinks a:hover,.social a:hover{transform:none}
 }
+
+/* Desktop: toon de navigatielinks ook als het details-menu niet opengeklapt is */
+@media(min-width:761px){
+  .mobile-menu:not([open]) .links{display:flex!important}
+}
 </style></head><body>
 <header><div class="wrap nav">
 <a class="brand" href="index.html" aria-label="SpelD home"><img src="SpelDlogo-03.png" alt="SpelD spellenclub Doetinchem"></a>
